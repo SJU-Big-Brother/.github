@@ -88,6 +88,15 @@ CCTV 위험 사건을 AI가 고르고, 근거와 함께 알려 준다.
 <img src="https://raw.githubusercontent.com/SJU-Big-Brother/.github/main/profile/assets/poster.jpg" alt="2026-2학기 창의설계경진대회 포스터" width="560">
 </div>
 
+## 수상
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/SJU-Big-Brother/.github/main/profile/assets/award-team.jpg" alt="창의설계경진대회 대상 수상 후 팀 사진" height="400">
+<img src="https://raw.githubusercontent.com/SJU-Big-Brother/.github/main/profile/assets/award-certificates.jpg" alt="창의설계경진대회 대상 상장" height="400">
+</div>
+
+2026년 제22회 세종대학교 창의설계경진대회 **대상** (2026년 12월 11일)
+
 ## 팀
 
 | 백지훈 | 홍의민 | 김재현 | 서현진 |
